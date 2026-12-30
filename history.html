@@ -1,0 +1,20 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Quiz History | QuizMaster</title>
+  <link rel="stylesheet" href="../css/style.css">
+  <script src="../js/history.js" defer></script>
+</head>
+<body>
+  <header class="navbar"><a class="brand" href="../index.html">✦ QuizMaster</a><nav><a href="../index.html">Home</a><a class="active" href="history.html">My History</a></nav></header>
+  <main class="history-wrap">
+    <div class="section-heading"><div><span class="eyebrow">YOUR PROGRESS</span><h1>Quiz history</h1></div><a class="btn btn-primary" href="../index.html">+ New quiz</a></div>
+    <div class="history-summary" id="historySummary"></div>
+    <div class="table-wrap"><table><thead><tr><th>Student</th><th>Category</th><th>Score</th><th>Percentage</th><th>Date</th></tr></thead><tbody id="historyBody"></tbody></table></div>
+    <p id="emptyHistory" class="empty-state hidden">No quiz attempts yet. Start your first quiz!</p>
+    <button id="clearHistory" class="btn btn-light clear-btn" type="button">Clear history</button>
+  </main>
+  <footer><p>QuizMaster · Keep learning, one quiz at a time.</p></footer>
+</body>
+</html>

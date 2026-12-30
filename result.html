@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Quiz Result | QuizMaster</title>
+  <link rel="stylesheet" href="../css/style.css"><link rel="stylesheet" href="../css/result.css">
+  <script src="../js/result.js" defer></script>
+</head>
+<body>
+  <header class="navbar"><a class="brand" href="../index.html">✦ QuizMaster</a><a class="nav-link" href="history.html">My History</a></header>
+  <main class="result-wrap">
+    <section class="result-card">
+      <span class="result-symbol" id="resultSymbol">🏆</span>
+      <span class="eyebrow">QUIZ COMPLETED</span>
+      <h1 id="resultHeading">Well done!</h1>
+      <p id="resultGreeting">Here is how you performed.</p>
+      <div class="score-circle"><strong id="scorePercent">0%</strong><span>YOUR SCORE</span></div>
+      <div class="result-stats">
+        <div><strong id="correctCount">0</strong><span>Correct</span></div>
+        <div><strong id="wrongCount">0</strong><span>Incorrect</span></div>
+        <div><strong id="totalCount">0</strong><span>Total</span></div>
+      </div>
+      <p class="result-category" id="resultCategory"></p>
+      <div class="result-actions"><a class="btn btn-primary" href="../index.html">Try another quiz</a><a class="btn btn-light" href="history.html">View history</a></div>
+      <p id="resultMessage" class="form-note" role="status"></p>
+    </section>
+  </main>
+</body>
+</html>

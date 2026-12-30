@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="QuizMaster - test your knowledge with interactive quizzes.">
+  <title>QuizMaster | Home</title>
+  <link rel="stylesheet" href="css/style.css">
+  <script src="js/main.js" defer></script>
+</head>
+<body>
+  <header class="navbar">
+    <a class="brand" href="index.html">✦ QuizMaster</a>
+    <nav aria-label="Main navigation">
+      <a class="active" href="index.html">Home</a>
+      <a href="pages/history.html">My History</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="hero-copy">
+        <span class="eyebrow">LEARN • PRACTICE • IMPROVE</span>
+        <h1>Challenge your mind.<br><span>Discover what you know.</span></h1>
+        <p>Choose a topic, answer fun questions and track your learning progress with QuizMaster.</p>
+        <a class="btn btn-primary" href="#start">Start a quiz <span aria-hidden="true">→</span></a>
+      </div>
+      <div class="hero-art" aria-hidden="true">
+        <div class="art-card"><span class="art-icon">?</span><strong>Ready to play?</strong><small>Your next challenge awaits.</small><div class="art-dots">● ● ●</div></div>
+        <span class="float float-one">✓</span><span class="float float-two">✦</span>
+      </div>
+    </section>
+
+    <section class="section" id="start">
+      <div class="section-heading">
+        <div><span class="eyebrow">PICK YOUR CHALLENGE</span><h2>Explore quiz categories</h2></div>
+        <p>Choose the subject you want to practise.</p>
+      </div>
+      <form id="startForm" class="start-panel">
+        <label for="studentName">Your name</label>
+        <input id="studentName" name="studentName" type="text" maxlength="30" placeholder="Enter your name" required>
+        <div id="categoryGrid" class="category-grid">
+          <button class="category-card selected" type="button" data-category="General Knowledge"><span class="category-icon">🌍</span><strong>General Knowledge</strong><small>Everyday facts</small></button>
+          <button class="category-card" type="button" data-category="Science"><span class="category-icon">🔬</span><strong>Science</strong><small>Explore the world</small></button>
+          <button class="category-card" type="button" data-category="Technology"><span class="category-icon">💻</span><strong>Technology</strong><small>Computers & coding</small></button>
+          <button class="category-card" type="button" data-category="Web Development"><span class="category-icon">🌐</span><strong>Web Development</strong><small>HTML, CSS & JS</small></button>
+        </div>
+        <button class="btn btn-primary start-btn" type="submit">Continue to quiz →</button>
+        <p class="form-note" id="formMessage" role="alert"></p>
+      </form>
+    </section>
+
+    <section class="stats-strip">
+      <div><strong>4</strong><span>Quiz categories</span></div>
+      <div><strong>10</strong><span>Questions per quiz</span></div>
+      <div><strong>15 min</strong><span>Time limit</span></div>
+    </section>
+  </main>
+  <footer><p>© 2026 QuizMaster. Built for learning and practice.</p></footer>
+</body>
+</html>
